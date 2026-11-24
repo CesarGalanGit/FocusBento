@@ -1,0 +1,120 @@
+.notes-card {
+  gap: clamp(8px, 1vw, 12px);
+}
+
+.notes-head {
+  align-items: flex-start;
+}
+
+.notes-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+  min-height: 24px;
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-chip);
+  background: var(--field-bg);
+  color: var(--faint);
+  font-size: 0.62rem;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transition:
+    color var(--dur) var(--ease-out),
+    border-color var(--dur) var(--ease-out);
+}
+
+.notes-status-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.notes-status.is-saving .notes-status-dot {
+  animation: status-blink 900ms var(--ease-in-out) infinite alternate;
+}
+
+@keyframes status-blink {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.notes-status.is-saved {
+  border-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.notes-status.is-error {
+  border-color: var(--accent-2-soft);
+  color: var(--danger);
+}
+
+.notes-area {
+  flex: 1;
+  width: 100%;
+  min-height: 96px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background-color: transparent;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(1.65em - 1px),
+    var(--border) calc(1.65em - 1px),
+    var(--border) 1.65em
+  );
+  background-attachment: local;
+  color: var(--ink);
+  caret-color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.65em;
+}
+
+.notes-area::placeholder {
+  color: var(--faint);
+  opacity: 1;
+}
+
+.notes-area:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+.notes-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  color: var(--faint);
+  font-size: 0.62rem;
+  letter-spacing: 0.015em;
+}
+
+@media (max-width: 1139px) {
+  .notes-area {
+    min-height: 150px;
+  }
+}
+
+@media (max-width: 759px) {
+  .notes-area {
+    min-height: 168px;
+    font-size: 16px;
+  }
+
+  .notes-status {
+    font-size: 0.62rem;
+  }
+}

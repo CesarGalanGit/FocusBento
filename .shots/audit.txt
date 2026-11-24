@@ -1,0 +1,989 @@
+﻿menu open focus { open: true, focus: 'theme-option is-selected', checked: 'true' }
+menu arrow focus { focus: 'Ne├│nCyberpunk', checked: 'false' }
+menu escape { open: false, focus: 'theme-trigger' }
+filled-900 {
+  "iw": 1440,
+  "ih": 900,
+  "scrollW": 1430,
+  "scrollH": 900,
+  "cards": [
+    {
+      "cls": "card clock-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    },
+    {
+      "cls": "card timer-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    },
+    {
+      "cls": "card sound-card",
+      "h": 811,
+      "scrollH": 809,
+      "clientH": 809,
+      "overflow": []
+    },
+    {
+      "cls": "card goals-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    },
+    {
+      "cls": "card notes-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    }
+  ],
+  "small": [
+    {
+      "fs": "9.76px",
+      "text": "00",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "06",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "12",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "18",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "24",
+      "cls": ""
+    },
+    {
+      "fs": "10.72px",
+      "text": "Listo",
+      "cls": "timer-status"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Enfoque",
+      "cls": "timer-mode-inside"
+    },
+    {
+      "fs": "10.24px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-dial-foot"
+    },
+    {
+      "fs": "9.6px",
+      "text": "25ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "5ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "15ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": "timer-reset"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "Rondas de hoy",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "0 rondas",
+      "cls": "timer-session-count"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Cada cuatro rondas, una pausa larg",
+      "cls": "timer-session-hint"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-notice"
+    },
+    {
+      "fs": "9.44px",
+      "text": "25 min",
+      "cls": "timer-mode-rule"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": "sound-mute"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Goteo constante sobre el cristal",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Murmullo c├ílido, tazas lejanas",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Madera que cruje despacio",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    }
+  ]
+}
+shot 20-filled-900.png
+undo-900 {
+  "iw": 1440,
+  "ih": 900,
+  "scrollW": 1430,
+  "scrollH": 900,
+  "cards": [
+    {
+      "cls": "card clock-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    },
+    {
+      "cls": "card timer-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    },
+    {
+      "cls": "card sound-card",
+      "h": 811,
+      "scrollH": 809,
+      "clientH": 809,
+      "overflow": []
+    },
+    {
+      "cls": "card goals-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    },
+    {
+      "cls": "card notes-card",
+      "h": 397,
+      "scrollH": 395,
+      "clientH": 395,
+      "overflow": []
+    }
+  ],
+  "small": [
+    {
+      "fs": "9.76px",
+      "text": "00",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "06",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "12",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "18",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "24",
+      "cls": ""
+    },
+    {
+      "fs": "10.72px",
+      "text": "Listo",
+      "cls": "timer-status"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Enfoque",
+      "cls": "timer-mode-inside"
+    },
+    {
+      "fs": "10.24px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-dial-foot"
+    },
+    {
+      "fs": "9.6px",
+      "text": "25ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "5ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "15ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": "timer-reset"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "Rondas de hoy",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "0 rondas",
+      "cls": "timer-session-count"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Cada cuatro rondas, una pausa larg",
+      "cls": "timer-session-hint"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-notice"
+    },
+    {
+      "fs": "9.44px",
+      "text": "25 min",
+      "cls": "timer-mode-rule"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": "sound-mute"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Goteo constante sobre el cristal",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Murmullo c├ílido, tazas lejanas",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Madera que cruje despacio",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    }
+  ]
+}
+shot 21-undo-900.png
+filled-768 {
+  "iw": 1366,
+  "ih": 768,
+  "scrollW": 1356,
+  "scrollH": 830,
+  "cards": [
+    {
+      "cls": "card clock-card",
+      "h": 392,
+      "scrollH": 390,
+      "clientH": 390,
+      "overflow": []
+    },
+    {
+      "cls": "card timer-card",
+      "h": 392,
+      "scrollH": 390,
+      "clientH": 390,
+      "overflow": []
+    },
+    {
+      "cls": "card sound-card",
+      "h": 755,
+      "scrollH": 753,
+      "clientH": 753,
+      "overflow": []
+    },
+    {
+      "cls": "card goals-card",
+      "h": 347,
+      "scrollH": 345,
+      "clientH": 345,
+      "overflow": []
+    },
+    {
+      "cls": "card notes-card",
+      "h": 347,
+      "scrollH": 345,
+      "clientH": 345,
+      "overflow": []
+    }
+  ],
+  "small": [
+    {
+      "fs": "9.76px",
+      "text": "00",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "06",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "12",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "18",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "24",
+      "cls": ""
+    },
+    {
+      "fs": "10.72px",
+      "text": "Listo",
+      "cls": "timer-status"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Enfoque",
+      "cls": "timer-mode-inside"
+    },
+    {
+      "fs": "10.24px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-dial-foot"
+    },
+    {
+      "fs": "9.6px",
+      "text": "25ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "5ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "15ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": "timer-reset"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "Rondas de hoy",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "0 rondas",
+      "cls": "timer-session-count"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Cada cuatro rondas, una pausa larg",
+      "cls": "timer-session-hint"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-notice"
+    },
+    {
+      "fs": "9.44px",
+      "text": "25 min",
+      "cls": "timer-mode-rule"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": "sound-mute"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Goteo constante sobre el cristal",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Murmullo c├ílido, tazas lejanas",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "42",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Madera que cruje despacio",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    }
+  ]
+}
+shot 22-filled-768.png
+shot 23-filled-768-full.png
+shot 24-timer-complete-new.png
+complete { innerOpacity: '0', mark: true, mode: 'Pausa5ÔÇ▓' }
+shot 25-reduced-motion.png
+reduced { reduce: true, bars: 'true' }
+mobile-390 {
+  "iw": 390,
+  "ih": 844,
+  "scrollW": 390,
+  "scrollH": 2295,
+  "cards": [
+    {
+      "cls": "card clock-card",
+      "h": 247,
+      "scrollH": 245,
+      "clientH": 245,
+      "overflow": []
+    },
+    {
+      "cls": "card timer-card",
+      "h": 588,
+      "scrollH": 586,
+      "clientH": 586,
+      "overflow": []
+    },
+    {
+      "cls": "card sound-card",
+      "h": 694,
+      "scrollH": 692,
+      "clientH": 692,
+      "overflow": []
+    },
+    {
+      "cls": "card goals-card",
+      "h": 339,
+      "scrollH": 337,
+      "clientH": 337,
+      "overflow": []
+    },
+    {
+      "cls": "card notes-card",
+      "h": 297,
+      "scrollH": 295,
+      "clientH": 295,
+      "overflow": []
+    }
+  ],
+  "small": [
+    {
+      "fs": "9.76px",
+      "text": "00",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "06",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "12",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "18",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "24",
+      "cls": ""
+    },
+    {
+      "fs": "10.08px",
+      "text": "Listo",
+      "cls": "timer-status"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Enfoque",
+      "cls": "timer-mode-inside"
+    },
+    {
+      "fs": "10.24px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-dial-foot"
+    },
+    {
+      "fs": "9.6px",
+      "text": "25ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "5ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "15ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": "timer-reset"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "Rondas de hoy",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "1 ronda",
+      "cls": "timer-session-count"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Cada cuatro rondas, una pausa larg",
+      "cls": "timer-session-hint"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-notice"
+    },
+    {
+      "fs": "9.44px",
+      "text": "25 min",
+      "cls": "timer-mode-rule"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": "sound-mute"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Goteo constante sobre el cristal",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Murmullo c├ílido, tazas lejanas",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Madera que cruje despacio",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    }
+  ]
+}
+shot 26-mobile-filled.png
+mobile-320 {
+  "iw": 320,
+  "ih": 700,
+  "scrollW": 320,
+  "scrollH": 2309,
+  "cards": [
+    {
+      "cls": "card clock-card",
+      "h": 241,
+      "scrollH": 239,
+      "clientH": 239,
+      "overflow": []
+    },
+    {
+      "cls": "card timer-card",
+      "h": 593,
+      "scrollH": 591,
+      "clientH": 591,
+      "overflow": []
+    },
+    {
+      "cls": "card sound-card",
+      "h": 694,
+      "scrollH": 692,
+      "clientH": 692,
+      "overflow": []
+    },
+    {
+      "cls": "card goals-card",
+      "h": 355,
+      "scrollH": 353,
+      "clientH": 353,
+      "overflow": []
+    },
+    {
+      "cls": "card notes-card",
+      "h": 297,
+      "scrollH": 295,
+      "clientH": 295,
+      "overflow": []
+    }
+  ],
+  "small": [
+    {
+      "fs": "9.76px",
+      "text": "00",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "06",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "12",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "18",
+      "cls": ""
+    },
+    {
+      "fs": "9.76px",
+      "text": "24",
+      "cls": ""
+    },
+    {
+      "fs": "10.08px",
+      "text": "Listo",
+      "cls": "timer-status"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Enfoque",
+      "cls": "timer-mode-inside"
+    },
+    {
+      "fs": "10.24px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-dial-foot"
+    },
+    {
+      "fs": "9.6px",
+      "text": "25ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "5ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "9.6px",
+      "text": "15ÔÇ▓",
+      "cls": "timer-mode-minutes"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": "timer-reset"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Reiniciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "Rondas de hoy",
+      "cls": ""
+    },
+    {
+      "fs": "10.56px",
+      "text": "1 ronda",
+      "cls": "timer-session-count"
+    },
+    {
+      "fs": "9.92px",
+      "text": "Cada cuatro rondas, una pausa larg",
+      "cls": "timer-session-hint"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Una sola cosa durante veinticinco ",
+      "cls": "timer-notice"
+    },
+    {
+      "fs": "9.44px",
+      "text": "25 min",
+      "cls": "timer-mode-rule"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": "sound-mute"
+    },
+    {
+      "fs": "10.56px",
+      "text": "Silenciar",
+      "cls": ""
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Goteo constante sobre el cristal",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Murmullo c├ílido, tazas lejanas",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-value"
+    },
+    {
+      "fs": "10.88px",
+      "text": "Madera que cruje despacio",
+      "cls": "sound-description"
+    },
+    {
+      "fs": "10.24px",
+      "text": "0",
+      "cls": "sound-readout"
+    }
+  ]
+}
+shot 27-mobile-320.png
+shot 28-mobile-320-full.png

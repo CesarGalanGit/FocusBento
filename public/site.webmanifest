@@ -1,0 +1,18 @@
+{
+  "name": "FocusBento — tu mesa de enfoque",
+  "short_name": "FocusBento",
+  "description": "Un espacio de trabajo ambiental con temporizador, sonidos, tres prioridades y notas que se guardan solas.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07110d",
+  "theme_color": "#08140f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

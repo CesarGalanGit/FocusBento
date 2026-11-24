@@ -1,0 +1,157 @@
+.clock-card {
+  justify-content: space-between;
+  gap: clamp(12px, 1.4vw, 20px);
+}
+
+.clock-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.clock-date {
+  color: var(--faint);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: right;
+  text-wrap: balance;
+}
+
+.clock-body {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.clock-time {
+  display: flex;
+  align-items: flex-start;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(3.35rem, 4.7vw, 4.6rem);
+  font-weight: 480;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.065em;
+  line-height: 0.92;
+}
+
+.clock-seconds {
+  margin-top: 0.16em;
+  margin-left: 0.38em;
+  color: var(--accent);
+  font-family: var(--font-ui);
+  font-size: 0.2em;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+.clock-greeting {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.22rem, 1.5vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: var(--title-tracking);
+  line-height: 1.12;
+}
+
+.clock-message {
+  max-width: 31ch;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.48;
+  text-wrap: pretty;
+}
+
+.dayline {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: auto;
+}
+
+.dayline-track {
+  position: relative;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--field-bg);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+.dayline-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--day-progress);
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent-2), var(--accent));
+  transition: width 1s var(--ease-out);
+}
+
+.dayline-marker {
+  position: absolute;
+  top: 50%;
+  left: var(--day-progress);
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface-strong);
+  color: var(--accent-2);
+  transition: left 1s var(--ease-out);
+}
+
+.dayline-labels {
+  display: flex;
+  justify-content: space-between;
+  color: var(--faint);
+  font-size: 0.61rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.dayline-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.7rem;
+}
+
+.dayline-phase {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink);
+  font-weight: 550;
+}
+
+.dayline-phase svg {
+  color: var(--accent);
+}
+
+@media (max-width: 1139px) {
+  .clock-time {
+    font-size: clamp(3.2rem, 6.6vw, 4.4rem);
+  }
+}
+
+@media (max-width: 759px) {
+  .clock-time {
+    font-size: clamp(3.7rem, 17vw, 5rem);
+  }
+
+  .clock-message {
+    font-size: 0.84rem;
+  }
+
+  .clock-date {
+    font-size: 0.69rem;
+    max-width: 18ch;
+  }
+}

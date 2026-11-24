@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#08140f" />
+    <meta
+      name="description"
+      content="FocusBento es un espacio de trabajo ambiental: temporizador de enfoque, sonidos, tres prioridades y notas que se guardan solas."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta property="og:title" content="FocusBento — tu mesa de enfoque" />
+    <meta
+      property="og:description"
+      content="Un rincón para concentrarte: temporizador, ambiente sonoro, tres prioridades y notas al vuelo."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preload" href="/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/chakra-600.woff2" as="font" type="font/woff2" crossorigin />
+    <title>FocusBento — tu mesa de enfoque</title>
+    <script>
+      ;(() => {
+        try {
+          const stored = JSON.parse(localStorage.getItem('focusbento:v1:theme') || 'null')
+          const valid = ['claro', 'bosque', 'neon', 'retro']
+          const hour = new Date().getHours()
+          const theme = valid.includes(stored)
+            ? stored
+            : hour >= 7 && hour < 19
+              ? 'claro'
+              : 'bosque'
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme =
+            theme === 'claro' || theme === 'retro' ? 'light' : 'dark'
+          const colors = {
+            claro: '#f2eee4',
+            bosque: '#08140f',
+            neon: '#060a11',
+            retro: '#ead8b7',
+          }
+          const meta = document.querySelector('meta[name="theme-color"]')
+          if (meta && colors[theme]) meta.setAttribute('content', colors[theme])
+        } catch {
+          document.documentElement.dataset.theme = 'bosque'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

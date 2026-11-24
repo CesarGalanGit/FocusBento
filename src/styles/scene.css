@@ -1,0 +1,287 @@
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scene::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 95% at 50% 40%, transparent 52%, rgba(0, 0, 0, 0.22) 100%);
+  opacity: 0;
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+html[data-theme='bosque'] .scene::before,
+html[data-theme='neon'] .scene::before {
+  opacity: 1;
+}
+
+.scene::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+}
+
+html[data-theme='retro'] .scene::after {
+  opacity: 0.07;
+}
+
+.scene-glow {
+  position: absolute;
+  inset: -25%;
+  background:
+    radial-gradient(46% 42% at 74% 8%, var(--scene-glow), transparent 70%),
+    radial-gradient(50% 48% at 6% 92%, var(--scene-glow-2), transparent 72%);
+  opacity: 0.9;
+  transition: background var(--dur-slow) var(--ease-out);
+}
+
+.scene-arc {
+  position: absolute;
+  top: -46vmax;
+  right: -30vmax;
+  width: 95vmax;
+  height: 95vmax;
+  border: 1px solid var(--scene-line);
+  border-radius: 50%;
+  opacity: var(--scene-arc-opacity);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+.scene-arc::before,
+.scene-arc::after {
+  content: '';
+  position: absolute;
+  border: 1px solid var(--scene-line);
+  border-radius: 50%;
+}
+
+.scene-arc::before {
+  inset: 9%;
+  opacity: 0.7;
+}
+
+.scene-arc::after {
+  inset: 21%;
+  opacity: 0.45;
+}
+
+.scene-sun {
+  position: absolute;
+  right: -6vw;
+  bottom: -34vh;
+  width: 62vw;
+  height: 62vw;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, var(--scene-sun) 0%, transparent 64%);
+  opacity: var(--scene-sun-opacity);
+  filter: blur(6px);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+html[data-theme='retro'] .scene-sun::before {
+  content: '';
+  position: absolute;
+  top: 22%;
+  left: 18%;
+  width: 64%;
+  height: 64%;
+  border-radius: 50%;
+  border: 1px solid rgba(52, 35, 22, 0.16);
+  box-shadow: 0 0 0 6vmin rgba(232, 185, 75, 0.05);
+}
+
+.scene-grid {
+  position: absolute;
+  right: -12%;
+  bottom: -28vh;
+  left: -12%;
+  height: 66vh;
+  background-image:
+    linear-gradient(to right, var(--scene-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--scene-grid) 1px, transparent 1px);
+  background-size: 68px 54px;
+  transform: perspective(560px) rotateX(66deg);
+  transform-origin: center bottom;
+  opacity: var(--scene-grid-opacity);
+  mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.9) 6%, transparent 72%);
+  -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.9) 6%, transparent 72%);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+html[data-theme='neon'] .scene-grid {
+  background-image:
+    linear-gradient(to right, var(--scene-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--scene-grid) 1px, transparent 1px),
+    radial-gradient(60% 80% at 50% 100%, rgba(255, 77, 141, 0.14), transparent 65%);
+}
+
+.scene-horizon {
+  position: absolute;
+  right: 0;
+  bottom: 20%;
+  left: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--scene-line) 18%, var(--scene-line) 82%, transparent);
+  opacity: var(--scene-horizon-opacity);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+html[data-theme='neon'] .scene-horizon {
+  bottom: 17%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(92, 242, 214, 0.45) 24%,
+    rgba(255, 77, 141, 0.4) 50%,
+    rgba(92, 242, 214, 0.45) 76%,
+    transparent
+  );
+  box-shadow: 0 0 32px rgba(92, 242, 214, 0.28);
+}
+
+html[data-theme='retro'] .scene-horizon {
+  bottom: 13%;
+}
+
+.scene-horizon::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  width: 26%;
+  height: 2px;
+  transform: translateX(-50%);
+  background: inherit;
+  filter: blur(6px);
+}
+
+.scene-moon {
+  position: absolute;
+  top: 8.5%;
+  right: 7%;
+  width: clamp(54px, 6.4vw, 94px);
+  height: clamp(54px, 6.4vw, 94px);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 40% 38%, rgba(255, 255, 255, 0.42), transparent 32%),
+    radial-gradient(circle, var(--accent) 0%, color-mix(in srgb, var(--accent) 55%, transparent) 46%, transparent 70%);
+  filter: blur(7px);
+  box-shadow:
+    0 0 38px rgba(200, 230, 154, 0.14),
+    0 0 100px rgba(200, 230, 154, 0.09);
+  opacity: var(--scene-moon-opacity);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+.scene-trees {
+  position: absolute;
+  right: -1%;
+  bottom: -1px;
+  left: -1%;
+  width: 102%;
+  height: clamp(150px, 25vh, 290px);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+.scene-trees-back {
+  fill: var(--scene-tree-back);
+  opacity: calc(var(--scene-trees-opacity) * 0.68);
+}
+
+.scene-trees-front {
+  fill: var(--scene-tree-front);
+  opacity: var(--scene-trees-opacity);
+}
+
+.scene-fireflies {
+  position: absolute;
+  inset: 0;
+  opacity: var(--scene-fireflies-opacity);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+.scene-fireflies span {
+  position: absolute;
+  left: var(--fly-x);
+  top: var(--fly-y);
+  width: var(--fly-size);
+  height: var(--fly-size);
+  border-radius: 50%;
+  background: var(--accent-2);
+  box-shadow: 0 0 8px 1px rgba(230, 184, 119, 0.5);
+  animation: firefly-drift var(--fly-duration) linear var(--fly-delay) infinite;
+}
+
+@keyframes firefly-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.85;
+  }
+  38% {
+    transform: translate3d(14px, -22px, 0);
+    opacity: 0.35;
+  }
+  62% {
+    opacity: 0.9;
+  }
+  80% {
+    transform: translate3d(-10px, -42px, 0);
+    opacity: 0.2;
+  }
+}
+
+html[data-theme='neon'] .scene::after {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.035) 0px,
+    rgba(255, 255, 255, 0.035) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  background-size: auto;
+  opacity: 1;
+  mix-blend-mode: soft-light;
+}
+
+html[data-theme='retro'] .scene-glow {
+  background:
+    radial-gradient(50% 44% at 84% 4%, rgba(232, 185, 75, 0.42), transparent 70%),
+    radial-gradient(60% 55% at 4% 100%, rgba(184, 72, 42, 0.16), transparent 72%);
+}
+
+@media (max-width: 900px) {
+  .scene-arc {
+    top: -30vmax;
+    right: -44vmax;
+    width: 100vmax;
+    height: 100vmax;
+    opacity: calc(var(--scene-arc-opacity) * 0.7);
+  }
+
+  .scene-moon {
+    top: 1.5%;
+    right: 6%;
+  }
+
+  .scene-trees {
+    height: clamp(120px, 17vh, 210px);
+    opacity: 0.8;
+  }
+
+  .scene-grid {
+    height: 48vh;
+  }
+}
