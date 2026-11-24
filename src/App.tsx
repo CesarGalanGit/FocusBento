@@ -35,7 +35,7 @@ export default function App() {
         Saltar al contenido
       </a>
       <Header theme={theme} onThemeChange={onThemeChange} />
-      <main id="main-content" className="bento" aria-label="Espacio de trabajo FocusBento">
+      <main id="main-content" className="bento" aria-label="Espacio de enfoque">
         <ClockCard />
         <TimerCard />
         <SoundCard theme={theme} />

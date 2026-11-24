@@ -69,7 +69,7 @@ export function NotesCard() {
                 hour12: false,
               }).format(savedAt)}`
             : 'Guardado'
-          : 'Se guarda solo'
+          : ''
 
   return (
     <article className="card notes-card" aria-labelledby="notes-title">
@@ -83,10 +83,12 @@ export function NotesCard() {
             Ideas sueltas
           </h2>
         </div>
-        <span className={`notes-status is-${state}`} role="status" aria-live="polite">
-          {state === 'saved' ? <CheckIcon size={13} /> : <span className="notes-status-dot" />}
-          {statusText}
-        </span>
+        {state !== 'idle' && (
+          <span className={`notes-status is-${state}`} role="status" aria-live="polite">
+            {state === 'saved' ? <CheckIcon size={13} /> : <span className="notes-status-dot" />}
+            {statusText}
+          </span>
+        )}
       </div>
 
       <label className="sr-only" htmlFor="notes-area">

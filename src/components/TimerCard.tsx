@@ -91,11 +91,11 @@ export function TimerCard() {
   }, [completedPulse])
 
   useEffect(() => {
-    const base = 'FocusBento — tu mesa de enfoque'
+    const base = 'Enfoque'
     if (running) {
-      document.title = `${formatDuration(remaining)} · ${TIMER_MODES[mode].label} — FocusBento`
+      document.title = `${formatDuration(remaining)} · ${TIMER_MODES[mode].label}`
     } else if (remaining < duration) {
-      document.title = `En pausa · ${TIMER_MODES[mode].label} — FocusBento`
+      document.title = `En pausa · ${TIMER_MODES[mode].label}`
     } else {
       document.title = base
     }
